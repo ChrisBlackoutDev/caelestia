@@ -10,6 +10,12 @@ local function wsaction(action, range, i)
             if action == "move" then
                 return hl.dispatch(hl.dsp.window.move({ workspace = z }))
             else
+                local active_monitor = hl.get_active_monitor()
+                local target_workspace = hl.get_workspace(z)
+                if active_monitor and target_workspace and target_workspace.monitor
+                    and active_monitor.name ~= target_workspace.monitor.name then
+                    hl.dispatch(hl.dsp.workspace.move({ workspace = z, monitor = active_monitor.name }))
+                end
                 return hl.dispatch(hl.dsp.focus({ workspace = z }))
             end
         end

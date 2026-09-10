@@ -19,6 +19,7 @@ python -m py_compile bootstrap/apply-prebuilt.py bootstrap/tests/apply-prebuilt.
 python -c 'import json; json.load(open("caelestia/shell.json")); json.load(open("vscode/settings.json"))'
 python -c 'import tomllib; tomllib.load(open("manifest.toml", "rb")); tomllib.load(open("profiles/kensa-desktop.toml", "rb"))'
 luac -p caelestia/hypr-vars.lua caelestia/hypr-user.lua hypr/hyprland.lua
+lua hypr/tests/workspace-actions.lua
 desktop-file-validate applications/*.desktop
 ```
 

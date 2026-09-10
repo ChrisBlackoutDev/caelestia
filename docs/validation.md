@@ -99,4 +99,4 @@ artifact and source locks rather than a broad configuration rollback.
 
 Verify package ownership and versions, `qs -c caelestia` source resolution, shell startup, Nexus panes, thumbnail generation, both monitors, launcher interrupt behavior, keybindings, lock/DPMS/suspend, portals, notifications, clipboard, screenshots, PipeWire, Bluetooth, printing, VPNs, Docker, SDDM, Steam, Cursor, OrcaSlicer, Todoist, Zen, office/document tools, and the deterministic Thunar `foot -D %f` terminal action.
 
-After reboot, repeat critical checks from a local graphical session and an independent SSH session. Keep the old repositories, Cursor AppImage, and migration backups until the final verification gate is explicitly accepted.
+After reboot, repeat critical checks from a local graphical session and an independent SSH session. Confirm `xdg-mime query default text/html` and the `http` and `https` scheme handlers all return `firefox.desktop`. Keep the old repositories, Cursor AppImage, and migration backups until the final verification gate is explicitly accepted.

@@ -7,6 +7,16 @@ firefox_root="$config_home/mozilla/firefox"
 profiles_ini="$firefox_root/profiles.ini"
 installs_ini="$firefox_root/installs.ini"
 
+set_default_browser() {
+    local mime_type
+
+    for mime_type in text/html x-scheme-handler/http x-scheme-handler/https; do
+        xdg-mime default firefox.desktop "$mime_type"
+    done
+}
+
+set_default_browser
+
 [[ -f "$profiles_ini" && -f "$installs_ini" ]] && exit 0
 
 mkdir -p "$firefox_root"

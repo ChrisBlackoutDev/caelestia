@@ -30,7 +30,7 @@ fish bootstrap/install.fish --stage core --dry-run
 fish bootstrap/install.fish --stage core --approve-aur
 ```
 
-The core stage installs the build prerequisites, shell/CLI runtime, lockscreen fallback, and core Caelestia components. It does not run `pacman -Syu`, issue an explicit removal or recursive cleanup, configure SDDM, enable services, install sudoers rules, or add groups. On an existing workstation, pacman can still propose replacing a conflicting stock provider; accept only the exact replacement set approved at the migration gate.
+The core stage installs the build prerequisites, shell/CLI runtime, lockscreen fallback, and core Caelestia components. The Firefox component also makes `firefox.desktop` the default handler for HTML and HTTP/HTTPS links, including browser-based authentication launched by desktop applications. It does not run `pacman -Syu`, issue an explicit removal or recursive cleanup, configure SDDM, enable services, install sudoers rules, or add groups. On an existing workstation, pacman can still propose replacing a conflicting stock provider; accept only the exact replacement set approved at the migration gate.
 
 For migration from the old fork rather than a fresh machine, keep the checksummed Phase 2 backup immutable. Create a separate empty cutover journal beneath the target user's home, then pass that work directory with the exact link migration flags:
 

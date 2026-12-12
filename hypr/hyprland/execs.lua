@@ -29,7 +29,7 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("caelestia shell -d")
 
     -- Start the personal top-right chat helper panel.
-    hl.exec_cmd("qs -c caelestia-ai")
+    hl.exec_cmd('test ! -f "${XDG_CONFIG_HOME:-$HOME/.config}/quickshell/caelestia-ai/shell.qml" || qs -c caelestia-ai')
 end)
 
 -- Resizer listeners

@@ -2,16 +2,16 @@
 -- here; the shell writes confirmed runtime changes to hypr-monitor-generated.lua.
 hl.monitor({
     output   = "DP-1",
-    mode     = "3840x2160@144",
+    mode     = "highres",
     position = "0x0",
-    scale    = 1.5,
+    scale    = 2,
 })
 
 hl.monitor({
     output   = "DP-3",
-    mode     = "3440x1440@200",
-    position = "-3440x0",
-    scale    = 1,
+    mode     = "highres",
+    position = "-1720x0",
+    scale    = 2,
 })
 
 hl.config({

@@ -1,7 +1,7 @@
 # Maintainer: ChrisBlackoutDev
 
 pkgname=caelestia-shell-fork
-pkgver=2.4.0.r75.g7e067b84
+pkgver=2.4.0.r76.g8883b13b
 pkgrel=1
 pkgdesc='Caelestia desktop shell with ChrisBlackoutDev customizations'
 arch=('x86_64')
@@ -37,11 +37,11 @@ optdepends=(
     'fprintd: fingerprint unlock for the lock screen'
     'howdy-next: face unlock for the lock screen'
 )
-makedepends=('git' 'cmake' 'ninja' 'qt6-shadertools')
+makedepends=('git' 'cmake' 'ninja' 'qt6-shadertools' 'python')
 provides=("caelestia-shell=$pkgver")
 conflicts=('caelestia-shell' 'caelestia-shell-git')
 
-_commit='7e067b84101ba4a1eebc220fa92c1038baa3c104'
+_commit='8883b13b2048839c8fcf3598015c094361fffa6d'
 source=("$pkgname::git+$url.git#commit=$_commit")
 sha256sums=('SKIP')
 

@@ -104,6 +104,16 @@ keybinds, and window rules. It is preferable to use `hypr-vars.lua` for changes 
 any changes should be made in `hypr-user.lua`.
 You can read more about configuring Hyprland on their [wiki](https://wiki.hypr.land/Configuring/Start/).
 
+Displays default to their highest resolution with 2× GUI scaling. At shell startup and when monitors connect or disconnect,
+the primary display selects the highest advertised resolution and then the fastest refresh rate available at that resolution.
+The primary is the connected output at `(0, 0)`; if it is absent, the shell keeps the previous connected primary or chooses a stable
+connector order. Replacing a monitor on the same port also triggers selection. When the maximum refresh rate is available only at a
+lower resolution, native resolution takes priority.
+
+Nexus → Display still supports manual adjustments with Keep/Revert. A kept mode remains until the next shell startup or monitor/primary
+change; the automatic selection preserves your chosen scale and layout. Existing saved overrides retain their scale, so change GUI scale
+to 200% in Nexus once if upgrading an existing setup. New and baseline displays default to 200%.
+
 ### Additional configuration
 
 Caelestia is a multifaceted ecosystem comprising the dotfiles (this repo), the [shell][shell-repo], and the [CLI][cli-repo].

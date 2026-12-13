@@ -50,12 +50,12 @@ if type(overrides) == "table" then
     end
 end
 
--- Default monitor conf
+-- Prefer native resolution; the shell selects its fastest supported refresh rate.
 hl.monitor({
     output   = "",
-    mode     = "highrr",
+    mode     = "highres",
     position = "auto",
-    scale    = 1.5,
+    scale    = 2,
 })
 
 -- Configs

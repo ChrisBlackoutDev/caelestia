@@ -1,6 +1,6 @@
 pkgbase = caelestia-shell-fork
 	pkgdesc = Caelestia desktop shell with ChrisBlackoutDev customizations
-	pkgver = 2.4.0.r75.g7e067b84
+	pkgver = 2.4.0.r76.g8883b13b
 	pkgrel = 1
 	url = https://github.com/ChrisBlackoutDev/shell-fork
 	arch = x86_64
@@ -9,6 +9,7 @@ pkgbase = caelestia-shell-fork
 	makedepends = cmake
 	makedepends = ninja
 	makedepends = qt6-shadertools
+	makedepends = python
 	depends = caelestia-cli
 	depends = quickshell-git
 	depends = glibc
@@ -35,10 +36,10 @@ pkgbase = caelestia-shell-fork
 	optdepends = asdbctl: controlling the brightness of Apple Studio Displays
 	optdepends = fprintd: fingerprint unlock for the lock screen
 	optdepends = howdy-next: face unlock for the lock screen
-	provides = caelestia-shell=2.4.0.r75.g7e067b84
+	provides = caelestia-shell=2.4.0.r76.g8883b13b
 	conflicts = caelestia-shell
 	conflicts = caelestia-shell-git
-	source = caelestia-shell-fork::git+https://github.com/ChrisBlackoutDev/shell-fork.git#commit=7e067b84101ba4a1eebc220fa92c1038baa3c104
+	source = caelestia-shell-fork::git+https://github.com/ChrisBlackoutDev/shell-fork.git#commit=8883b13b2048839c8fcf3598015c094361fffa6d
 	sha256sums = SKIP
 
 pkgname = caelestia-shell-fork
